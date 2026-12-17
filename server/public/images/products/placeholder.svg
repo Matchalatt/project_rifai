@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F8FAFC"/>
+  <rect x="40" y="40" width="720" height="520" rx="12" stroke="#E2E8F0" stroke-width="2" stroke-dasharray="8 8"/>
+  <rect x="316" y="216" width="168" height="120" rx="10" stroke="#94A3B8" stroke-width="2.5"/>
+  <line x1="340" y1="306" x2="460" y2="306" stroke="#CBD5E1" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="348" y="244" width="104" height="44" rx="4" stroke="#94A3B8" stroke-width="2"/>
+  <text x="400" y="384" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="600" fill="#64748B" letter-spacing="1.5">FOTO PRODUK BELUM TERSEDIA</text>
+</svg>
